@@ -2,24 +2,31 @@ package org.firstinspires.ftc.teamcode;
 
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
-import com.qualcomm.robotcore.hardware.HardwareMap;
 
-import org.firstinspires.ftc.teamcode.mechanisms.NERDmechanics;
+import org.firstinspires.ftc.teamcode.mechanisms.NerdMechanics;
 @TeleOp
 public class DcMotorNERD extends OpMode {
 
+     NerdMechanics bench = new NerdMechanics();
 
-     NERDmechanics bench = new NERDmechanics();
 
     @Override
-    public void init(){
-      bench.init(HardwareMap);
+    public void init() {
+        bench.init(hardwareMap);
 
     }
     @Override
     public void loop(){
+        telemetry.addData("Status","Motor half power");
 
-     bench.setLinearSlideMotor0(0.5);
+        bench.setMecanumWheelMotor0(0.5);
+
+        bench.setMecanumWheelMotor1(0.5);
+
+        bench.setMecanumWheelMotor2(0.5);
+
+        bench.setMecanumWheelMotor3(0.5);
+
     }
 
 
