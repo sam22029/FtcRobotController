@@ -25,7 +25,7 @@ public class NerdDrive1 extends LinearOpMode {
 
         while (opModeIsActive()) {
             // Negate Y so pushing forward gives +1.0
-            double drive = -gamepad1.left_stick_y;
+            double drive = -gamepad1.right_stick_y;
             double turn  =  gamepad1.right_stick_x;
 
             // Split-stick arcade math
